@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "typings": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "start": "tsdx watch",
+    "build": "tsdx build",
+    "test": "tsdx test",
+    "lint": "tsdx lint",
+    "prepare": "tsdx build",
+    "size": "size-limit",
+    "analyze": "size-limit --why"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "tsdx lint"
+    }
+  },
+  "prettier": {
+    "printWidth": 80,
+    "semi": true,
+    "singleQuote": true,
+    "trailingComma": "es5"
+  },
+  "name": "docusaurus-plugin-all-in-one-accessibility",
+  "description": "Website accessibility widget for improving WCAG 2.0, 2.1, 2.2 and ADA, EAA compliance!",
+  "author": "Skynet Technologies USA LLC <developer3@skynettechnologies.com>",
+  "module": "dist/docusaurus-plugin-all-in-one-accessibility.esm.js",
+  "size-limit": [
+    {
+      "path": "dist/docusaurus-plugin-all-in-one-accessibility.cjs.production.min.js",
+      "limit": "10 KB"
+    },
+    {
+      "path": "dist/docusaurus-plugin-all-in-one-accessibility.esm.js",
+      "limit": "10 KB"
+    }
+  ],
+  "devDependencies": {
+    "@size-limit/preset-small-lib": "^11.2.0",
+    "husky": "^9.1.7",
+    "size-limit": "^11.2.0",
+    "tsdx": "^0.14.1",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.9.2",
+    "@docusaurus/types": "3.9.2",
+    "@docusaurus/utils-validation": "3.9.2",
+    "tslib": "^2.6.0",
+    "react-bootstrap": "^2.10.9"
+  },
+  "engines": {
+    "node": ">=20.0"
+  },
+  "repository": {
+    "url": "https://github.com/skynettechnologies/docusaurus-plugin-all-in-one-accessibility.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/skynettechnologies/docusaurus-plugin-all-in-one-accessibility",
+  "keywords": [
+    "docusaurus",
+    "docusaurus-plugin",
+    "accessibility",
+    "wcag",
+    "ada",
+    "eaa",
+    "a11y",
+    "widget",
+    "plugin",
+    "all-in-one-accessibility"
+  ]
+}
